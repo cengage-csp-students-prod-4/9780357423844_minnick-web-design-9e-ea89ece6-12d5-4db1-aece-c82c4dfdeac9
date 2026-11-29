@@ -1,0 +1,19 @@
+
+Status: PASSED!
+Check: 1
+Test: "Name" added to comment section of the file index.html
+Reason: 'Student Name: firstname lastname' was found in the program output.None
+Timestamp: 2026-11-29 23:01:21.287587
+
+Status: PASSED!
+Check: 2
+Test: "Date" added to comment section of the file index.html
+Reason: 'Date: MM/DD/YYYY' was found in the program output.None
+Timestamp: 2026-11-29 23:01:21.287959
+
+Status: FAILED!
+Check: 3
+Test: Title updated to 'Learning Bootstrap | Apply Your Knowledge 12'
+Reason: AttributeError occurred: 'NoneType' object has no attribute 'text'
+Error : AttributeError - 'NoneType' object has no attribute 'text'
+Timestamp: 2026-11-29 23:01:21.288201
