@@ -1,8 +1,8 @@
 <!doctype html>
 <!-- 
-    Student Name: 
-	  File Name:
-	  Current Date: 
+    Student Name: Hunter Cabreira
+	  File Name: index.html
+	  Current Date: 11/28/2026
  -->
 <html lang="en">
   <head>
@@ -26,7 +26,36 @@
     
     <!-- Main Content Area -->
     <main class="container my-5">
-            
+      <div id="carouselStackedIndicators" class="carousel slide">
+        <div class="carousel-inner rounded-5">
+          <div class="carousel-item active">
+            <img src="images/new-york-east.jpg" class="d-block w-100" alt="East New York">
+          </div>
+          <div class="carousel-item">
+            <img src="images/new-york-empire.jpg" class="d-block w-100" alt="Empire State Building">
+          </div>
+          <div class="carousel-item">
+            <img src="images/new-york-south.jpg" class="d-block w-100" alt="South New York">
+          </div>
+        </div>
+        <div class="d-flex justify-content-between align-items-center">
+          <div>
+            <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide="prev">
+              <span class="carousel-icon-prev" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide="next">
+              <span class="carousel-icon-next" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          </div>
+        </div>
+      </div>
     </main>
     
     <!-- Footer -->
@@ -34,7 +63,7 @@
        
         <div class="container text-white">
             <p>&copy; Copyright 2021. All Rights Reserved.</p>
-            <p>Webpage Created by: Student's Name</p>
+            <p>Webpage Created by: Hunter Cabreira</p>
         </div>
         
     </footer>  
