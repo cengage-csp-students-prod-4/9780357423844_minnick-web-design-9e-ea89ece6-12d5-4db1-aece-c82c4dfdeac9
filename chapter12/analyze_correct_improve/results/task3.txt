@@ -1,0 +1,13 @@
+
+Status: PASSED!
+Check: 1
+Test: `nav-item` added to the list item elements of the file index.html
+Reason: None
+Timestamp: 2026-11-30 03:13:29.688709
+
+Status: FAILED!
+Check: 2
+Test: Classes added to the anchor elements of the file index.html
+Reason: TypeError occurred: argument of type 'NoneType' is not iterable
+Error : TypeError - argument of type 'NoneType' is not iterable
+Timestamp: 2026-11-30 03:13:29.690681
