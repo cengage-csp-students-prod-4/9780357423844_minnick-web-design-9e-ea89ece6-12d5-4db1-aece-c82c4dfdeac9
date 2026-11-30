@@ -1,0 +1,161 @@
+<!--
+Name: Hunter Cabreira
+File Name: index.html
+Date: 09/12/2026
+-->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Student Clubs Info Website: Home Page</title>
+        <meta charset="utf-8">
+        <meta name="description" content="Home page that provides basic info about the website">
+        <link rel="stylesheet" href="css/styles.min.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Emblema+One&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+        <link rel="manifest" href="/site.webmanifest">
+        <!-- Bootstrap CSS -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    </head>
+
+    <body>
+        <!-- Skip to Content Link -->  
+        <a class="skip" href="#content">Skip to Content</a>
+
+        <!-- Mobile Nav -->
+        <nav class="mobile-nav">
+        <div id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="clubs.html">Clubs</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </div>
+            <a class="nav-icon" onclick="menu()">
+                <div id="icon">&#9776;</div>
+            </a>
+        </nav>
+
+        <header>
+            <h1>Student Clubs Info</h1>
+        </header>
+        
+    <!-- Bootstrap Navigation bar -->
+        <nav class="navbar navbar-expand-sm navbar-dark fixed-top">
+        
+            <a class="navbar-brand" href="index.html">Home</a>
+            
+            <!-- Hamburger menu icon -->
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <!-- Navbar links -->
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="clubs.html">Clubs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="events.html">Events</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+
+        </nav>
+
+        <header class="jumbotron jumbotron-fluid">
+            <div class="container">
+                <h1 class="display-0 font-weight-bolder">Interested In Joining A Club?</h1>
+                <p class="lead font-weight-bold">Find Yours Today!</p>
+                <a href="clubs.html" role="button" class="btn btn-outline-secondary btn-lg text-black">Find My Club</a>
+            </div>
+        </header>
+        
+        <!--The Main element contains to primary information for every club-->
+        <main>
+            <section class="welcome">
+                <figure>
+                    <video poster="images/group-of-students.jpg" controls class="img-fluid rounded">
+                        <source src="media/website-info.mp4" type="video/mp4">
+                        <source src="media/website-info.webm" type="video/webm">
+                        <track src="media/captions.vtt" kind="captions" srclang="en" label="English Captions" default>
+                        <track src="media/descriptions.vtt" kind="descriptions" srclang="en" label="English Descriptions">
+                        <p>Your browser does not support the video</p>
+                    </video>
+                <figcaption>Find your club today</figcaption>
+                </figure>
+               <article>
+               <p>
+                    Welcome to the Student Clubs Info Website. Discover
+                   club activities, develop skills, meet new people,
+                    and get involved with our school community.
+                </p>
+                </article>
+
+               <h2>Explore Activities</h2>
+
+                <p>
+                    Our website showcases a variety of student clubs,
+                    activities, and events for students of all interests and
+                    backgrounds.
+                </p>
+            </section>
+        </main>
+
+        <main>
+            <div id="questions">
+                <p onclick="ans1()">How do I join a club?</p>
+                <p onclick="ans2()">How many clubs can I join?</p>
+                <p onclick="ans3()">Where can I learn more about a club?</p>
+            </div>
+            <div id="answer">
+                <h2>Answer:</h2>
+                <p></p>
+            </div>
+        </main>
+
+        <footer>
+            <div id="copyright">
+                <p>
+                    &copy; 2026 Student Clubs and Events
+                </p>
+
+                <p>
+                    School and Administration Contact Information
+                    <p><a href="https://hilo.hawaii.edu/">University of Hawaii at Hilo</a></p>
+                    <a href="mailto:"></a>
+                </p>
+            </div>
+            <div class="social">
+                <a href="https://www.facebook.com" target="_blank">
+                    <img src="images/facebook-logo.png" alt="Facebook logo">
+                </a>
+                <a href="https://www.twitter.com" target="_blank">
+                    <img src="images/twitter-logo.png" alt="Twitter logo">                        
+                </a>
+            </div>
+        </footer>
+
+        <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+        <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/popper.js@1.14.7/dist/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+
+        <script src="scripts/script.js"></script>
+
+    </body>
+</html>
