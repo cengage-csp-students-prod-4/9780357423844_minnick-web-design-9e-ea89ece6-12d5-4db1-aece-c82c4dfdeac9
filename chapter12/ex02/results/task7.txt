@@ -1,49 +1,43 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
 Test: The header element has been added to the file index.html
-Reason: Assertion failed: Header element is missing
-Error : AssertionError - Header element is missing
-Timestamp: 2026-11-30 04:31:09.995506
+Reason: None
+Timestamp: 2026-11-30 04:32:49.050182
 
 Status: FAILED!
 Check: 2
 Test: The jumbotron class has been added to the header element in the file index.html
 Reason: Assertion failed: Jumbotron class is missing from the header element
 Error : AssertionError - Jumbotron class is missing from the header element
-Timestamp: 2026-11-30 04:31:09.997333
+Timestamp: 2026-11-30 04:32:49.053109
 
-Status: FAILED!
+Status: PASSED!
 Check: 3
 Test: The div element has been nested within the header element in the file index.html
-Reason: AttributeError occurred: 'NoneType' object has no attribute 'find'
-Error : AttributeError - 'NoneType' object has no attribute 'find'
-Timestamp: 2026-11-30 04:31:09.999129
+Reason: None
+Timestamp: 2026-11-30 04:32:49.056077
 
-Status: FAILED!
+Status: PASSED!
 Check: 4
 Test: The container class has been added to the div element in the file index.html
-Reason: AttributeError occurred: 'NoneType' object has no attribute 'find'
-Error : AttributeError - 'NoneType' object has no attribute 'find'
-Timestamp: 2026-11-30 04:31:10.001218
+Reason: None
+Timestamp: 2026-11-30 04:32:49.059504
 
-Status: FAILED!
+Status: PASSED!
 Check: 5
 Test: The h1 element has been added to the div element in the file index.html
-Reason: AttributeError occurred: 'NoneType' object has no attribute 'find'
-Error : AttributeError - 'NoneType' object has no attribute 'find'
-Timestamp: 2026-11-30 04:31:10.002902
+Reason: None
+Timestamp: 2026-11-30 04:32:49.061113
 
-Status: FAILED!
+Status: PASSED!
 Check: 6
 Test: The p element has been added to the div element in the file index.html
-Reason: AttributeError occurred: 'NoneType' object has no attribute 'find'
-Error : AttributeError - 'NoneType' object has no attribute 'find'
-Timestamp: 2026-11-30 04:31:10.004649
+Reason: None
+Timestamp: 2026-11-30 04:32:49.062848
 
-Status: FAILED!
+Status: PASSED!
 Check: 7
 Test: The a element has been added to the div element in the file index.html
-Reason: AttributeError occurred: 'NoneType' object has no attribute 'find'
-Error : AttributeError - 'NoneType' object has no attribute 'find'
-Timestamp: 2026-11-30 04:31:10.006303
+Reason: None
+Timestamp: 2026-11-30 04:32:49.064473
