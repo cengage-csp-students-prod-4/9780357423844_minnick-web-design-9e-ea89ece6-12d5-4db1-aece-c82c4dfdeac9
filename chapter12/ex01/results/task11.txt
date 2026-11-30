@@ -1,0 +1,37 @@
+
+Status: PASSED!
+Check: 1
+Test: The bg-dark-purple class has been added to the nav element
+Reason: None
+Timestamp: 2026-11-30 04:22:29.885395
+
+Status: FAILED!
+Check: 2
+Test: The hero class has been added to the header element
+Reason: Assertion failed: hero class is missing from the header element
+Error : AssertionError - hero class is missing from the header element
+Timestamp: 2026-11-30 04:22:29.887936
+
+Status: PASSED!
+Check: 3
+Test: The welcome class has been added to the div element nested within the header element
+Reason: None
+Timestamp: 2026-11-30 04:22:29.890768
+
+Status: PASSED!
+Check: 4
+Test: The text-dark-purple class has been added to the h1 element within the header element
+Reason: None
+Timestamp: 2026-11-30 04:22:29.893119
+
+Status: PASSED!
+Check: 5
+Test: The bg-dark-purple class has been added to the anchor element within the header element
+Reason: None
+Timestamp: 2026-11-30 04:22:29.895409
+
+Status: PASSED!
+Check: 6
+Test: The bg-dark-purple class has been added to the footer element
+Reason: None
+Timestamp: 2026-11-30 04:22:29.897852
