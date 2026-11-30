@@ -1,31 +1,30 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
 Test: create a style rule for the `class` selector **bg-light-blue** and add a declaration that sets the `background-color` to **#cce6ff**
-Reason: Assertion failed: background-color not set to #cce6ff
-Error : AssertionError - background-color not set to #cce6ff
-Timestamp: 2026-11-30 03:24:27.110205
+Reason: None
+Timestamp: 2026-11-30 03:24:49.340877
 
 Status: PASSED!
 Check: 2
 Test: Add a `link` to the *styles.css* file below the link to the Bootstrap CDN
 Reason: None
-Timestamp: 2026-11-30 03:24:27.115969
+Timestamp: 2026-11-30 03:24:49.343444
 
 Status: PASSED!
 Check: 3
 Test: Add the **bg-light-blue** class value to the `header` element
 Reason: None
-Timestamp: 2026-11-30 03:24:27.137375
+Timestamp: 2026-11-30 03:24:49.355144
 
 Status: PASSED!
 Check: 4
 Test: Add the **bg-light-blue** class value to the `div` element that creates the second column within the `main` element
 Reason: None
-Timestamp: 2026-11-30 03:24:27.141248
+Timestamp: 2026-11-30 03:24:49.357281
 
 Status: PASSED!
 Check: 5
 Test: Add the **bg-light-blue** class value to the `div` element that creates the fourth column within the `main` element
 Reason: None
-Timestamp: 2026-11-30 03:24:27.144838
+Timestamp: 2026-11-30 03:24:49.359332
